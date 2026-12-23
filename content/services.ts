@@ -96,7 +96,34 @@ export const services: Service[] = [
       },
     ],
     zonas:
-      'Nuestra base está en La Algaba, junto a Sevilla. La mayoría de nuestras bodas son en Sevilla capital y su provincia: haciendas y cortijos, iglesias del centro, la Sierra de Sevilla o Utrera, y prebodas por Santa Cruz y el Real Alcázar. También trabajamos en toda Andalucía (Cádiz, Huelva, Córdoba, Málaga, Granada, Jaén y Almería) y fuera de ella, con el desplazamiento incluido en el presupuesto desde el principio. Estas son algunas de las bodas que hemos contado, completas:',
+      'Nuestro estudio está en Sevilla. La mayoría de nuestras bodas son en Sevilla capital y su provincia: haciendas y cortijos, iglesias del centro, la Sierra de Sevilla o Utrera, y prebodas por Santa Cruz y el Real Alcázar. También trabajamos en toda Andalucía (Cádiz, Huelva, Córdoba, Málaga, Granada, Jaén y Almería) y fuera de ella, con el desplazamiento incluido en el presupuesto desde el principio. Estas son algunas de las bodas que hemos contado, completas:',
+    // Los nombres los dio el estudio el 18-12-2026 como sitios donde ha
+    // trabajado. Todavía NO se sabe qué boda fue en cada uno, así que van
+    // aquí juntos y no en la ficha de cada reportaje: ponerle a una pareja una
+    // hacienda que no es la suya sería inventar.
+    lugares: [
+      {
+        titulo: 'Haciendas y fincas',
+        nombres: [
+          'Hacienda Alboreá', 'Hacienda Azahares', 'Hacienda Caridad', 'Hacienda Santa Eufemia',
+          'Hacienda Orán', 'Hacienda Tierra Blanca', 'Hacienda El Cortijuelo', 'Hacienda de Regla',
+          'Hacienda Campo Alegre', 'Hacienda Al-Yamanah', 'Hacienda Domitila', 'Hacienda El Olivar',
+          'Hacienda Pino La Legua', 'Hacienda El Alba', 'Hacienda La Andrada', 'Hacienda La Estrella',
+          'Finca Herencia', 'Finca Santa Clotilde',
+        ],
+      },
+      {
+        titulo: 'Iglesias',
+        nombres: [
+          'Catedral de Sevilla', 'Basílica de la Macarena', 'Basílica del Cachorro',
+          'Capilla de la Esperanza de Triana', 'Parroquia de Nuestra Señora de la O',
+          'Parroquia de Santa María Magdalena', 'Parroquia de San Andrés', 'Parroquia de San Bernardo',
+          'Parroquia de San Isidoro del Campo', 'Parroquia de Nuestra Señora de la Estrella',
+          'Iglesia de Nuestra Señora de la Asunción', 'Iglesia de San José de Calasanz', 'Iglesia de la Oliva',
+          'Iglesia de Santa María de las Flores (Hornachuelos, Córdoba)', 'Iglesia de los Basilios (Granada)',
+        ],
+      },
+    ],
     faqIds: ['precio', 'disponibilidad', 'ver-boda-entera', 'cuantos-sois', 'galeria', 'preboda'],
   },
   {
@@ -216,7 +243,7 @@ export const services: Service[] = [
       },
     ],
     zonas:
-      'Rodamos sobre todo en Sevilla y su provincia, desde nuestra base en La Algaba: haciendas, cortijos e iglesias, del centro de la ciudad a la Sierra. También en toda Andalucía (Cádiz, Huelva, Córdoba, Málaga, Granada, Jaén y Almería) y fuera de ella, con el desplazamiento incluido en el presupuesto desde el principio. Estas son algunas de las bodas que hemos contado en vídeo:',
+      'Rodamos sobre todo en Sevilla y su provincia, desde nuestro estudio en Sevilla: haciendas, cortijos e iglesias, del centro de la ciudad a la Sierra. También en toda Andalucía (Cádiz, Huelva, Córdoba, Málaga, Granada, Jaén y Almería) y fuera de ella, con el desplazamiento incluido en el presupuesto desde el principio. Estas son algunas de las bodas que hemos contado en vídeo:',
     faqIds: ['precio', 'foto-y-video', 'entrega', 'disponibilidad', 'cuantos-sois'],
   },
 ];

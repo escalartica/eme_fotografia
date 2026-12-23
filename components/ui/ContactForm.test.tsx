@@ -244,6 +244,33 @@ describe('ContactForm: consentimiento', () => {
     expect(global.fetch).not.toHaveBeenCalled();
   });
 
+  /*
+   * El botón «Siguiente» del paso 5 y el «Consultar disponibilidad» del 6
+   * ocupaban el MISMO nodo del DOM: React cambiaba su `type` de button a
+   * submit en mitad del clic, y el navegador remataba ese clic como envío.
+   * Resultado: al llegar al último paso ya salía en rojo «Necesitamos
+   * vuestro permiso…» sin que nadie hubiera tocado nada.
+   */
+  it('al llegar al último paso no enseña el error del permiso antes de tiempo', async () => {
+    const user = userEvent.setup();
+    render(<ContactForm />);
+    await user.type(screen.getByLabelText('Vuestros nombres'), 'Ana');
+    await user.click(screen.getByRole('button', { name: /siguiente/i }));
+    await user.type(screen.getByLabelText('Correo electrónico'), 'ana@example.com');
+    await user.click(screen.getByRole('button', { name: /siguiente/i }));
+    await user.type(screen.getByLabelText('Fecha'), '2027-06-12');
+    await user.type(screen.getByLabelText('Lugar o pueblo'), 'Carmona');
+    await user.click(screen.getByRole('button', { name: /siguiente/i }));
+    await user.selectOptions(screen.getByLabelText('Cobertura'), 'foto-y-video');
+    await user.click(screen.getByRole('button', { name: /siguiente/i }));
+    await user.type(screen.getByLabelText('Contádnoslo con vuestras palabras'), 'Hola');
+    await user.click(screen.getByRole('button', { name: /siguiente/i }));
+
+    expect(screen.getByRole('checkbox')).toBeVisible();
+    expect(screen.queryByText(/necesitamos vuestro permiso/i)).toBeNull();
+    expect(screen.getByRole('checkbox')).not.toHaveAttribute('aria-invalid');
+  });
+
   it('manda la marca de consentimiento al servidor', async () => {
     const user = userEvent.setup();
     render(<ContactForm />);

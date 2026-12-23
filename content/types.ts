@@ -22,8 +22,9 @@ export interface SiteInfo {
   facebookUrl: string;
   facebookName: string;
   facebookLikes: number;
-  tiktokUrl: string;
-  tiktokHandle: string;
+  /** null = no se enlaza (ver content/site.ts). */
+  tiktokUrl: string | null;
+  tiktokHandle: string | null;
   /** Phone in E.164 without '+' (for wa.me links). */
   whatsappNumber: string;
   /** Phone as displayed to people. */
@@ -155,6 +156,12 @@ export interface Service {
    * «Descubierta: sin indexar» en Search Console).
    */
   zonas?: string;
+  /**
+   * Haciendas, fincas e iglesias en las que ha trabajado el estudio, dichas
+   * por el propio estudio. Se pintan como texto corrido dentro de «Dónde
+   * trabajamos»: son los nombres que una pareja escribe en Google.
+   */
+  lugares?: { titulo: string; nombres: string[] }[];
   /**
    * Ids de content/faq.ts que responde esta página, en orden. Se pintan y
    * van en el FAQPage de la página; las que llevan `isPendingConfirmation`

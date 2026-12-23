@@ -69,11 +69,13 @@ export function Footer() {
             Facebook
             <span className="sr-only"> (se abre en una pestaña nueva)</span>
           </a>
-          <a className={styles.link} href={site.tiktokUrl} target="_blank" rel="noreferrer" data-cursor="abrir">
-            <TikTokIcon className={styles.socialIcon} size={15} />
-            TikTok
-            <span className="sr-only"> (se abre en una pestaña nueva)</span>
-          </a>
+          {site.tiktokUrl && (
+            <a className={styles.link} href={site.tiktokUrl} target="_blank" rel="noreferrer" data-cursor="abrir">
+              <TikTokIcon className={styles.socialIcon} size={15} />
+              TikTok
+              <span className="sr-only"> (se abre en una pestaña nueva)</span>
+            </a>
+          )}
         </div>
       </div>
 

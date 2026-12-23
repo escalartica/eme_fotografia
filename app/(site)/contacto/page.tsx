@@ -134,10 +134,12 @@ export default function Page() {
                   <FacebookIcon size={16} />
                   Facebook
                 </a>
-                <a href={site.tiktokUrl} target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
-                  <TikTokIcon size={16} />
-                  TikTok
-                </a>
+                {site.tiktokUrl && (
+                  <a href={site.tiktokUrl} target="_blank" rel="noopener noreferrer" className={styles.contactLink}>
+                    <TikTokIcon size={16} />
+                    TikTok
+                  </a>
+                )}
               </dd>
             </div>
             <div className={styles.contactRow}>
