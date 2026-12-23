@@ -290,6 +290,14 @@ export default function Page() {
               </a>
             </div>
             <p className={propios.reservaPie}>
+              Sus fotos, en Instagram:{' '}
+              <a href={mascotas.instagramUrl} target="_blank" rel="noreferrer">
+                {mascotas.instagramHandle}
+                <span className="sr-only"> (se abre en una pestaña nueva)</span>
+              </a>
+              .
+            </p>
+            <p className={propios.reservaPie}>
               ¿Buscas fotógrafa de boda? <Link href="/servicios/fotografia-de-boda">Aquí está la otra mitad de Eme</Link>.
             </p>
           </section>

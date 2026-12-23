@@ -11,7 +11,9 @@ describe('schema.org generators', () => {
     expect(schema.name).toBe(site.brandName);
     expect(schema.email).toBe(site.email);
     expect(schema.telephone).toBe(`+${site.whatsappNumber}`);
-    expect(schema.sameAs).toEqual([site.instagramUrl, site.facebookUrl, site.tiktokUrl, site.bodasNetUrl]);
+    expect(schema.sameAs).toEqual(
+      [site.instagramUrl, site.facebookUrl, site.tiktokUrl, site.bodasNetUrl].filter(Boolean)
+    );
     expect(schema.address.addressLocality).toBe('La Algaba');
     expect(schema.aggregateRating).toMatchObject({ ratingValue: site.bodasNetRating, reviewCount: site.bodasNetReviewCount, bestRating: 5 });
     expect(schema.hasOfferCatalog.itemListElement).toHaveLength(3);

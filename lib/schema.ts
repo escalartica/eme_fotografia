@@ -110,7 +110,9 @@ function localBusinessNode() {
     },
     areaServed: AREA_SERVED,
     knowsLanguage: 'es',
-    sameAs: [site.instagramUrl, site.facebookUrl, site.tiktokUrl, site.bodasNetUrl],
+    sameAs: [site.instagramUrl, site.facebookUrl, site.tiktokUrl, site.bodasNetUrl].filter(
+      (url): url is string => Boolean(url)
+    ),
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: site.bodasNetRating,

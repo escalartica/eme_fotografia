@@ -28,15 +28,15 @@ describe('Footer', () => {
 
   it('renders the real Facebook and Instagram community numbers, thousands-separator formatted', () => {
     render(<Footer />);
-    expect(screen.getByText(/2\.320/)).toBeInTheDocument();
+    expect(screen.getByText(/2\.315/)).toBeInTheDocument();
     expect(screen.getByText(/me gusta en Facebook/i)).toBeInTheDocument();
-    expect(screen.getByText(/1\.622/)).toBeInTheDocument();
+    expect(screen.getByText(/1\.667/)).toBeInTheDocument();
     expect(screen.getByText(/seguidores en Instagram/i)).toBeInTheDocument();
   });
 
   it('renders the migrated numbers as a secondary detail line, not a headline stat', () => {
     render(<Footer />);
-    const stats = screen.getByText(/2\.320 me gusta en Facebook/i);
+    const stats = screen.getByText(/2\.315 me gusta en Facebook/i);
     expect(stats.closest('ul')?.className).toMatch(/stats/i);
   });
 

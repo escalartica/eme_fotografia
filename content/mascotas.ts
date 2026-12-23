@@ -11,8 +11,9 @@ import type { FaqEntry } from './types';
  * página dice que se piden por WhatsApp o correo en vez de publicar una cifra
  * que nadie ha firmado.
  *
- * Las redes de la submarca (@emeycompania) no existen todavía, así que no se
- * enlazan. Cuando existan, van aquí.
+ * Las redes de la submarca: Instagram @emeycompania existe desde noviembre de
+ * 2026 (comprobado en vivo el 18-12-2026). TikTok @emeycompania todavía no,
+ * así que no se enlaza.
  */
 
 export interface MascotaFoto {
@@ -25,6 +26,8 @@ export interface MascotaFoto {
 export const mascotas = {
   route: '/mascotas',
   marca: 'Eme & Compañía',
+  instagramUrl: 'https://www.instagram.com/emeycompania',
+  instagramHandle: '@emeycompania',
   metaTitle: 'Fotógrafa de mascotas en Sevilla',
   metaDescription:
     'Eme & Compañía: sesiones de fotos de mascotas en Sevilla (perros, gatos, conejos, caballos y más) con la mirada de una fotógrafa de bodas.',

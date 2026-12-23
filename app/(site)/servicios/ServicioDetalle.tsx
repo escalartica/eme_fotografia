@@ -355,6 +355,15 @@ export function ServicioDetalle({ service }: { service: Service }) {
                   ))}
                 </div>
               )}
+              {/* Texto corrido, no lista: cada nombre es una búsqueda real
+                  («fotógrafo boda Hacienda Azahares») y así se lee como
+                  frase en vez de como un muro de viñetas. */}
+              {service.lugares?.map((grupo) => (
+                <div key={grupo.titulo} className={styles.prosaBloque}>
+                  <h3 className={styles.prosaTitulo}>{grupo.titulo} en las que hemos trabajado</h3>
+                  <p className={styles.prosaTexto}>{grupo.nombres.join(' · ')}.</p>
+                </div>
+              ))}
             </div>
           </section>
         )}

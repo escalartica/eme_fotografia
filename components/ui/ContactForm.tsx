@@ -573,10 +573,16 @@ function mensajeDeError(field: { name: string; validationMessage: string }): str
             Atrás
           </button>
         )}
+        {/* `key` distinta en cada botón: sin ella React reutilizaba el MISMO
+            nodo y le cambiaba el `type` de button a submit en mitad del clic
+            en «Siguiente» del paso 5. El navegador remataba ese clic como un
+            envío, `handleSubmit` validaba el formulario entero y el último
+            paso aparecía ya con el error rojo del permiso sin que la pareja
+            hubiera tocado nada. Con dos claves son dos botones distintos. */}
         {step < TOTAL_STEPS - 1 ? (
-          <button type="button" onClick={goNext}>Siguiente</button>
+          <button key="siguiente" type="button" onClick={goNext}>Siguiente</button>
         ) : (
-          <button type="submit" disabled={isSubmitting}>
+          <button key="enviar" type="submit" disabled={isSubmitting}>
             {isSubmitting ? 'Enviando…' : 'Consultar disponibilidad'}
           </button>
         )}

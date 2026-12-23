@@ -34,14 +34,19 @@ export const site: SiteInfo = {
   email: 'info@emefotografiasevilla.com',
   instagramUrl: 'https://www.instagram.com/eme_fotografia_sevilla',
   instagramHandle: '@eme_fotografia_sevilla',
-  instagramFollowers: 1622,
+  instagramFollowers: 1667,
   // Verified via web search: facebook.com/EmeFotografiaSevilla, name "EME Fotografia Sevilla",
   // ~2,329 likes reported (close to the ~2320 in the WhatsApp Business profile snapshot).
   facebookUrl: 'https://www.facebook.com/EmeFotografiaSevilla/',
   facebookName: 'EME Fotografia Sevilla',
-  facebookLikes: 2320,
-  tiktokUrl: 'https://www.tiktok.com/@emesevilla',
-  tiktokHandle: '@emesevilla',
+  facebookLikes: 2315,
+  // TikTok SIN ENLAZAR desde el 23-12-2026. @emesevilla, revisada en vivo el
+  // 18-12-2026, no tiene foto ni descripción, tiene 10 seguidores y sus
+  // vídeos no son de bodas: a una pareja que pulsara ahí le restaba en vez de
+  // sumar. Cuando el estudio tenga una cuenta de TikTok de bodas, se pone su
+  // dirección aquí y vuelve a salir en el pie, el menú, contacto y el schema.
+  tiktokUrl: null,
+  tiktokHandle: null,
   // Contact number given by the studio for the floating WhatsApp button.
   whatsappNumber: '34635025378',
   phoneDisplay: '635 02 53 78',
@@ -60,10 +65,11 @@ export const site: SiteInfo = {
   // (bodas.net/fotografos/eme-fotografia-sevilla--e71289) on 2026-09-03 --
   // the client confirmed this is the correct/current profile after an
   // earlier, unrelated profile URL was mistakenly shared. 5.0/5 rating,
-  // 67 reviews, "más de 125 parejas lo han contratado".
+  // 67 reviews, "más de 125 parejas lo han contratado". Recontado en vivo el
+  // 18-12-2026: 68 opiniones; Instagram 1.667 seguidores; Facebook 2.315.
   bodasNetUrl: 'https://www.bodas.net/fotografos/eme-fotografia-sevilla--e71289',
   bodasNetRating: 5.0,
-  bodasNetReviewCount: 67,
+  bodasNetReviewCount: 68,
   // EL RECUENTO DE PAREJAS ES DEL ESTUDIO, NO DE BODAS.NET, y por eso ya no
   // se llama `bodasNetCoupleCount`. La ficha de Bodas.net dice "más de 125":
   // ésa es la cuenta de las parejas que llegaron POR LA PLATAFORMA, que es

@@ -29,7 +29,7 @@ const REDES = [
   { href: site.instagramUrl, label: 'Instagram' },
   { href: site.tiktokUrl, label: 'TikTok' },
   { href: site.facebookUrl, label: 'Facebook' },
-];
+].filter((red): red is { href: string; label: string } => Boolean(red.href));
 
 /**
  * Lo que tarda el panel en irse, en milisegundos, y por qué ese número.

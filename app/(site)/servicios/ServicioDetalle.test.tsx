@@ -189,6 +189,16 @@ describe.each(services.map((s) => [s.slug, s] as const))('ServicioDetalle (%s)',
     expect(screen.getByRole('link', { name: 'Eme & Compañía' })).toHaveAttribute('href', '/mascotas');
   });
 
+  it('nombra las haciendas, fincas e iglesias que dio el estudio, como texto y no como lista', () => {
+    const { container } = render(<ServicioDetalle service={service} />);
+    for (const grupo of service.lugares ?? []) {
+      expect(screen.getByRole('heading', { level: 3, name: new RegExp(grupo.titulo) })).toBeInTheDocument();
+      for (const nombre of grupo.nombres) {
+        expect(container.textContent).toContain(nombre);
+      }
+    }
+  });
+
   it('links back up to the services index', () => {
     // Sin migas visibles en el sitio, este enlace es la única vuelta al padre
     // desde una página hija.
